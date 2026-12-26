@@ -1,0 +1,20 @@
+{
+  "name": "ibubbl-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial sample: a local sandbox for the iBubbl API. No message is sent.",
+  "type": "module",
+  "bin": "./index.js",
+  "exports": "./index.js",
+  "license": "MIT",
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  }
+}
